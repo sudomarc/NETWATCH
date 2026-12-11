@@ -4,8 +4,12 @@ Static product site for NETWATCH NG, rebuilt from the presentation experience ob
 
 ## Deployment
 
-This site is deployed by the Vercel project linked to `sudomarc/NETWATCH`.
-Commits pushed to the connected production branch are deployed automatically by Vercel.
+This site is served by the Vercel project linked to `sudomarc/NETWATCH`
+at <https://netwatch-kohl.vercel.app/> (the canonical URL used in
+`index.html`, `sitemap.xml`, and `llms.txt`). Note that the repository's
+`vercel.json` sets `git.deploymentEnabled: false`, so pushes do **not**
+deploy automatically; publishing a new version is a deliberate action
+in Vercel.
 The signed APT package repository is a separate service published on GitHub Pages.
 
 ## Overview

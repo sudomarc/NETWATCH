@@ -12,6 +12,10 @@ is the Python 3 rewrite of NETWATCH. The legacy Bash 1.x toolkit
 (`netwatch.sh`, `netwatch-ipv6.sh`, `netwatch-router.sh`) remains in this
 repository; this document describes NETWATCH NG.
 
+Project website: <https://netwatch-kohl.vercel.app/> — the showcase site
+(source in [`website/`](website/)). It is separate from the signed APT
+package repository published on GitHub Pages (see Installation below).
+
 ## What it does
 
 From the TUI you can:
